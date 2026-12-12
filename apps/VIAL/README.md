@@ -6,7 +6,7 @@ A hex image to use [VIAL](https://get.vial.today/''), the elegant GUI tool that 
 
 You'll need the firmware file (`veebkeeb-vial.hex`) and a USB cable.
 
-### 1. Save your layout
+### 1. Save your layout (ignore if you're not already using VIAL)
 
 If you've customised your keymap, open Vial and use **File > Save current layout** first. You can load it back after flashing.
 
