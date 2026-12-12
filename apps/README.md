@@ -10,4 +10,4 @@ The first step is to flash the VIAL image to the macropad. Then just apply the k
  
   1) Go to [vial.rocks](https://vial.rocks) in a browser or [download vial](https://get.vial.today/)
   2) Follow the instructions in the [vial manual](https://get.vial.today/manual/). Tune keys/lighting until it fits your workflow
-  8) Enjoy your VEEBKEEB
+  8) Enjoy your veebkeeb
