@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "uid": 0,
+  "layout": [
+    [
+      ["KC_J", "KC_K", "KC_L"],
+      ["KC_I", "KC_O", "LCTL(KC_B)"],
+      ["LSFT(KC_BSPC)", "LCTL(KC_Z)", "LT1(KC_M)"]
+    ],
+    [
+      ["KC_LEFT", "KC_SPACE", "KC_RIGHT"],
+      ["KC_N", "LSFT(KC_Z)", "KC_F9"],
+      ["KC_F10", "KC_A", "KC_TRNS"]
+    ],
+    [
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"],
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"],
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"]
+    ],
+    [
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"],
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"],
+      ["KC_TRNS", "KC_TRNS", "KC_TRNS"]
+    ]
+  ],
+  "encoder_layout": [[], [], [], []],
+  "layout_options": -1,
+  "macro": [],
+  "vial_protocol": 6,
+  "via_protocol": 9,
+  "tap_dance": [],
+  "combo": [],
+  "key_override": [],
+  "settings": {}
+}
