@@ -2,7 +2,29 @@
 
 A hex image to use [VIAL](https://get.vial.today/''), the elegant GUI tool that lets you change things on the fly. 
 
+## Flashing new firmware to your veeb keeb
 
-This is **definitely** recommended for beginners.
+You'll need the firmware file (`veeb-keeb.hex`) and a USB cable.
+
+### 1. Save your layout
+
+If you've customised your keymap, open Vial and use **File > Save current layout** first. You can load it back after flashing.
+
+### 2. Put the keyboard into bootloader mode
+
+Unplug the keyboard. Hold down the top left key and plug it back in while still holding it. The keyboard will stop typing; that means it's ready.
+
+
+### 3. Flash the file
+
+**Windows or macOS:** download [QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases), open `veeb-keeb.hex`, check the MCU is set to `atmega32u4`, and click **Flash**. Toolbox should say "DFU device connected" before you click.
+
+**Linux:** install `dfu-programmer` from your package manager, then run:
+
+```sh
+dfu-programmer atmega32u4 erase --force
+dfu-programmer atmega32u4 flash --force veeb-keeb.hex
+dfu-programmer atmega32u4 reset
+```
 
 
