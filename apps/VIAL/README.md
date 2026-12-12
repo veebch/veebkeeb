@@ -23,7 +23,7 @@ Unplug the keyboard. Hold down the top left key and plug it back in while still 
 
 ```sh
 dfu-programmer atmega32u4 erase --force
-dfu-programmer atmega32u4 flash --force veeb-keeb.hex
+dfu-programmer atmega32u4 flash --force veebkeeb-vial.hex
 dfu-programmer atmega32u4 reset
 ```
 
