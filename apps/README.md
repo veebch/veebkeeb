@@ -2,7 +2,7 @@
  
 The directories contain more information on the keymaps for a variety of popular apps.
 
-The first step is to flash the [VIAL](/firmware) firmware image to the macropad. Then just apply the keymapping suggestions for your app of choice.
+The first step is to flash the [VIAL firmware](/firmware) image to the macropad. Then just apply the keymapping suggestions for your app of choice.
 
   # How to Tweak
 
