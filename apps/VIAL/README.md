@@ -17,7 +17,7 @@ Unplug the keyboard. Hold down the top left key and plug it back in while still 
 
 ### 3. Flash the file
 
-**Windows or macOS:** download [QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases), open `veeb-keeb.hex`, check the MCU is set to `atmega32u4`, and click **Flash**. Toolbox should say "DFU device connected" before you click.
+**Windows or macOS:** download [QMK Toolbox](https://github.com/qmk/qmk_toolbox/releases), open `veebkeeb-vial.hex`, check the MCU is set to `atmega32u4`, and click **Flash**. Toolbox should say "DFU device connected" before you click.
 
 **Linux:** install `dfu-programmer` from your package manager, then run:
 
