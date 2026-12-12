@@ -4,7 +4,7 @@ A hex image to use [VIAL](https://get.vial.today/''), the elegant GUI tool that 
 
 ## Flashing new firmware to your veeb keeb
 
-You'll need the firmware file (`veeb-keeb.hex`) and a USB cable.
+You'll need the firmware file (`veebkeeb-vial.hex`) and a USB cable.
 
 ### 1. Save your layout
 
