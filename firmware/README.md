@@ -1,6 +1,6 @@
 # Firmware
 
-A hex image to use [VIAL](https://get.vial.today/''), the elegant GUI tool that lets you change things on the fly. 
+A hex image to use [VIAL](https://get.vial.today/''), "Vial is a feature-rich open-source cross-platform (Windows, Linux and Mac) GUI and a QMK fork for configuring your keyboard in real time". 
 
 ## Flashing new firmware to your veeb keeb
 
